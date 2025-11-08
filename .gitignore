@@ -1,33 +1,30 @@
-# Gradle files
-.gradle/
-build/
+# PHP Configuration
+config.php
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Database
+*.sql.backup
 
-# Log/OS Files
+# Logs
 *.log
+error_log
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.apk
-output.json
+# OS Files
+.DS_Store
+Thumbs.db
 
-# IntelliJ
-*.iml
+# IDE
+.vscode/
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+*.sublime-project
+*.sublime-workspace
 
-# Keystore files
-*.jks
-*.keystore
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+# Uploads (if any)
+uploads/*
+!uploads/.gitkeep
